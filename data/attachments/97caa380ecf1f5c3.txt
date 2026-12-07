@@ -1,0 +1,13 @@
+Отправлен запрос:
+URI: https://dummyjson.com/products/add
+Port: 443
+Timeout: 15000
+Method: POST
+Headers: null
+Query params: null
+Body: {"title":"Ноутбук-1262","category":"laptops","price":867}
+
+Получен ответ:
+Status code: 201
+Headers: {Date=Mon, 07 Dec 2026 16:44:54 GMT, Content-Type=application/json; charset=utf-8, Content-Length=73, Connection=keep-alive, access-control-allow-credentials=true, etag=W/"49-p257WVppH+Pdi8w/I+Rw12a03JY", strict-transport-security=max-age=15552000; includeSubDomains, vary=Origin, Accept-Encoding, x-content-type-options=nosniff, x-dns-prefetch-control=off, x-download-options=noopen, x-frame-options=SAMEORIGIN, x-ratelimit-limit=100, x-ratelimit-remaining=99, x-ratelimit-reset=1796661904, x-xss-protection=1; mode=block, cf-cache-status=DYNAMIC, Report-To={"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rAFhyACtCrM7brfwy3QRliEhTCp8ZbHxLlp4X9%2Fn3X%2FUG5uWP9rSUQ7GZIZTjr5JbmOe5Z9fwWy8pu5mpuc7SUCb378Z5gOjjmQ0lLRZ9dN6zqUNCFFOCp5j%2FPON4PfH"}]}, Nel={"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}, Server=cloudflare, CF-RAY=a664ff64ce25896d-BOS}
+Body: {id=195, title=Ноутбук-1262, price=867, category=laptops}
