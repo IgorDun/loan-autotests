@@ -1,0 +1,2 @@
+Браузер успешно запущен:
+ChromeDriver: chrome on linux (c240a2de3f530ec83246e16db0044d96)

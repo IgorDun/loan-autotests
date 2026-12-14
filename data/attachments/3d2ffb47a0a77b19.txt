@@ -1,0 +1,13 @@
+Отправлен запрос:
+URI: https://dummyjson.com/products/0
+Port: 443
+Timeout: 15000
+Method: GET
+Headers: {content-type=application/json;charset=utf-8}
+Query params: null
+Body: null
+
+Получен ответ:
+Status code: 404
+Headers: {Date=Mon, 14 Dec 2026 22:06:47 GMT, Content-Type=application/json; charset=utf-8, Content-Length=43, Connection=keep-alive, access-control-allow-credentials=true, etag=W/"2b-IQyQdFvJMIROTqQVG2bK4ASsAqg", strict-transport-security=max-age=15552000; includeSubDomains, vary=Origin, Accept-Encoding, x-content-type-options=nosniff, x-dns-prefetch-control=off, x-download-options=noopen, x-frame-options=SAMEORIGIN, x-ratelimit-limit=100, x-ratelimit-remaining=99, x-ratelimit-reset=1797286015, x-xss-protection=1; mode=block, cf-cache-status=DYNAMIC, Report-To={"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=W0IeSo%2BYmLF83d4VTusYUNX4QfI9nXjFmxh086BU02lhBp8mKd3nebpbRpkL6ZI8S3pq9iiO33YG0VI1sU%2F5nVDHRUHXRX3pXzO86FCnodGTdQ%2FrfC1MBrHXNnsqv18a"}]}, Nel={"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}, Server=cloudflare, CF-RAY=a6a084883834e827-PIT}
+Body: {message=Product with id '0' not found}
