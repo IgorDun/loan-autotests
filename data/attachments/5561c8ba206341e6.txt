@@ -1,0 +1,13 @@
+Отправлен запрос:
+URI: https://dummyjson.com/products/add
+Port: 443
+Timeout: 15000
+Method: POST
+Headers: null
+Query params: null
+Body: {"title":"Ноутбук-6446","category":"laptops","price":339}
+
+Получен ответ:
+Status code: 201
+Headers: {Date=Mon, 28 Dec 2026 13:58:50 GMT, Content-Type=application/json; charset=utf-8, Content-Length=73, Connection=keep-alive, access-control-allow-credentials=true, etag=W/"49-goxuBd8RuDlzjjm7I82wRtwnRbA", strict-transport-security=max-age=15552000; includeSubDomains, vary=Origin, Accept-Encoding, x-content-type-options=nosniff, x-dns-prefetch-control=off, x-download-options=noopen, x-frame-options=SAMEORIGIN, x-ratelimit-limit=100, x-ratelimit-remaining=96, x-ratelimit-reset=1798466336, x-xss-protection=1; mode=block, cf-cache-status=DYNAMIC, Nel={"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}, Report-To={"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=l9OJ2vgyiJaTfD2ljmh5YtUmZIdrSGtPbyrEuUDyqlhb%2BCd%2Flbh056wzYuq11knZ1s5xlFtlauZkTFJqNjE3pP3SobFIdv2ZaeNkxNIWHnr39CrVGouP1AKsOk7LFS3o"}]}, Server=cloudflare, CF-RAY=a71115069a68211a-IAD}
+Body: {id=195, title=Ноутбук-6446, price=339, category=laptops}
